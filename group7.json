@@ -1,0 +1,44 @@
+[
+  {
+    "first_name": "Osman Aamir",
+    "last_name": "Kamara",
+    "student_id": "905005240",
+    "role": "superadmin"
+  },
+  {
+    "first_name": "Nicholas",
+    "last_name": "Davies",
+    "student_id": "905005031",
+    "role": "admin"
+  },
+  {
+    "first_name": "Ahkmed Gibril",
+    "last_name": "Bangura",
+    "student_id": "905005079",
+    "role": "admin"
+  },
+  {
+    "first_name": "Fatmata Lamrana",
+    "last_name": "Sall",
+    "student_id": "905005414",
+    "role": "admin"
+  },
+  {
+    "first_name": "Emmanuel T",
+    "last_name": "Bendu",
+    "student_id": "905005331",
+    "role": "member"
+  },
+  {
+    "first_name": "Emmanuel William Dixon",
+    "last_name": "Charlie",
+    "student_id": "905004772",
+    "role": "admin"
+  },
+  {
+    "first_name": "Sylvia",
+    "last_name": "lahai",
+    "student_id": "905004622",
+    "role": "member"
+  }
+]

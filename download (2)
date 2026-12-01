@@ -1,0 +1,7 @@
+*.sqlite*
+*.log
+.env
+__pycache__/
+group7.json
+backups/
+credentials*.txt

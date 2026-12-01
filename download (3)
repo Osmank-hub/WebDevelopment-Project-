@@ -1,0 +1,12 @@
+Options -Indexes
+# SQLite storage is outside this directory by default.
+<FilesMatch "^(config\.php|router\.php|setup\.php|seed\.php|modules\.sql|GROUP_TESTING\.md|START_HERE\.txt|README\.md|TESTING\.md|schema\.sql|.*\.sqlite.*|.*\.log|\.env)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(group7\.json|team_setup\.php|FINAL_RELEASE\.md)$">
+Require all denied
+</FilesMatch>
+<FilesMatch "\.(md|txt|json|sql|py|zip|bak)$">
+    Require all denied
+</FilesMatch>

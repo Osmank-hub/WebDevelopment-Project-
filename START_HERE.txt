@@ -1,0 +1,21 @@
+DJANGO GIRLS SIERRA LEONE — GROUP PROJECT V3
+Group leader: Osman Aamir Kamara | 905005240 | BIT 2103F
+1. Extract this folder to C:\Projects\DjangoGirls_v3.
+2. Open it in VS Code. In PowerShell run:
+   $env:Path = "C:\xampp\php;" + $env:Path
+   php -m
+   Enable pdo_sqlite and sqlite3 in the loaded php.ini if absent.
+3. Set a private database location (outside the served directory):
+   New-Item -ItemType Directory -Force C:\Projects\DG-private
+   $env:APP_DB_PATH = "C:\Projects\DG-private\portal.sqlite"
+4. Create your superadmin using your chosen email and password:
+   php setup.php YOUR_EMAIL "YOUR_UNIQUE_PASSWORD"
+   Replace both placeholders; password must be 12–72 bytes.
+5. Optional demo accounts and sample resources:
+   php seed.php "DemoMember2026!"
+6. Start the server from this folder:
+   php -S 127.0.0.1:8000 router.php
+7. Browse http://127.0.0.1:8000 and log in.
+   Demo member: member@example.test; mentor: mentor@example.test.
+   Both use the demo password above. Never seed a production database.
+8. See GROUP_TESTING.md for verification and management.
